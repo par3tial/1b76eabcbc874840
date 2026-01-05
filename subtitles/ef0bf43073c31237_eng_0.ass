@@ -1,0 +1,483 @@
+[Script Info]
+Title: English (US)
+Original Script: Showgate  [http://www.crunchyroll.com/user/Showgate]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0020,0020,0018,0
+Style: Main - Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,2,2,0020,0020,0018,0
+Style: Main - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,8,0010,0010,0018,0
+Style: Main - Top + Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,2,8,0010,0010,0018,0
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0018,1
+Style: Flashback - Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,2,2,0010,0010,0018,1
+Style: Flashback - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,2,8,0010,0010,0018,1
+Style: Flashback - Top + Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,2,8,0010,0010,0018,1
+Style: No margin,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0000,0000,0018,0
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.00,0:00:06.44,Main,Sign,0000,0000,0000,,{\shad0\fnArial\fs20\c&HCED9CE&\bord0\b1\move(315,342,315,228.286,1290,1500)\t(1290,1500,\fs14)}Sara Kusanagi
+Dialogue: 0,0:00:02.23,0:00:06.44,Main,Sign,0000,0000,0000,,{\fad(440,1)\bord3\fnCourier New\an3\b1\shad0\fs16\pos(608.686,289.107)}#{\c&HD0FC2E&}TheDemonLord'sDescendant{\c&HFFFFFF&}MakesHerGradeSchoolDebut
+Dialogue: 0,0:00:02.67,0:00:06.43,Main - Top,Sara,0000,0000,0000,,I am Sara Kusanagi, and I will\Nbe your classmate starting today.
+Dialogue: 0,0:00:06.43,0:00:11.89,Main,Sara,0000,0000,0000,,I have never been to school before, \Nso I may impose upon you,
+Dialogue: 0,0:00:11.89,0:00:14.61,Main,Sara,0000,0000,0000,,but I hope you'll be friends with me.
+Dialogue: 0,0:00:15.00,0:00:17.33,Main,Girl A,0000,0000,0000,,Why haven't you been to school before?
+Dialogue: 0,0:00:17.33,0:00:19.34,Main,Sara,0000,0000,0000,,It's rather complicated.
+Dialogue: 0,0:00:19.34,0:00:20.67,Main,Girl A,0000,0000,0000,,Like how?
+Dialogue: 0,0:00:20.67,0:00:24.49,Main,Yamashita,0000,0000,0000,,Come on, stop prying into another \Nstudent's family circumstances.
+Dialogue: 0,0:00:24.49,0:00:25.49,Main,Girl A,0000,0000,0000,,Okay.
+Dialogue: 0,0:00:25.92,0:00:28.61,Flashback,Principal,0000,0000,0000,,About the new transfer student,\N Kusanagi-san...
+Dialogue: 0,0:00:28.92,0:00:31.19,Flashback,Principal,0000,0000,0000,,Make sure not to pry into her business.
+Dialogue: 0,0:00:31.19,0:00:32.08,Flashback,Principal,0000,0000,0000,,Got it?
+Dialogue: 0,0:00:32.08,0:00:37.05,Flashback,Yamashita,0000,0000,0000,,But sir, this student has clearly\Nbeen through a lot, and she's
+Dialogue: 0,0:00:37.05,0:00:40.07,Flashback,Yamashita,0000,0000,0000,,transferring with barely any explanation...
+Dialogue: 0,0:00:40.07,0:00:41.64,Flashback,Principal,0000,0000,0000,,Please, just leave it.
+Dialogue: 0,0:00:43.14,0:00:46.71,Main,Sara,0000,0000,0000,,I cannot divulge where I hail from\N or was raised,
+Dialogue: 0,0:00:46.71,0:00:51.43,Main,Sara,0000,0000,0000,,but you may inquire as to \Nmy hobbies or favorite foods.
+Dialogue: 0,0:00:52.38,0:00:57.46,Main - Italics,Yamashita,0000,0000,0000,,She talks like she's some\N sort of old-world royalty...
+Dialogue: 0,0:00:57.46,0:01:01.74,Main - Italics,Yamashita,0000,0000,0000,,Is a princess from the Sengoku period \Nhiding her true identity
+Dialogue: 0,0:01:01.74,0:01:04.16,Main - Italics,Yamashita,0000,0000,0000,,while going to a normal school?
+Dialogue: 0,0:01:04.48,0:01:06.33,Main - Italics,Yamashita,0000,0000,0000,,Nah, of course not.
+Dialogue: 0,0:02:41.44,0:02:42.94,Main,Sara,0000,0000,0000,,And there.
+Dialogue: 0,0:02:42.94,0:02:45.04,Main,Yamashita,0000,0000,0000,,Th-That's correct.
+Dialogue: 0,0:02:45.89,0:02:48.44,Main - Top + Italics,Yasunaga,0000,0000,0000,,Looks like a big shot has entered the ring.
+Dialogue: 0,0:02:46.68,0:02:51.77,Main,Sign,0000,0000,0000,,{\fnCourier New\b1\shad0\bord1\fad(230,440)\c&H93A3E1&\pos(312.874,278.546)}Yayoi Yasunaga
+Dialogue: 0,0:02:46.68,0:02:51.77,Main,Sign,0000,0000,0000,,{\fnCourier New\b1\shad0\bord1\an8\fs20\fad(230,440)\c&H8FA7D5&\pos(548.398,203.498)}Grade Schooler
+Dialogue: 0,0:02:48.44,0:02:51.38,Main - Top + Italics,Yasunaga,0000,0000,0000,,She's cute {\i0}and{\i1} she's smart?
+Dialogue: 0,0:02:51.38,0:02:54.50,Main - Top + Italics,Yasunaga,0000,0000,0000,,I guess it wouldn't hurt to make friends.
+Dialogue: 0,0:02:55.69,0:02:59.85,Main - Top,Okumura,0000,0000,0000,,K-Kusanagi-san, what cram school do you go to?
+Dialogue: 0,0:02:56.69,0:02:59.86,Main,Sign,0000,0000,0000,,{\fnCourier New\b1\shad0\bord1\fad(480,1)\c&H90DFB9&\pos(320.303,278.546)}Hideto Okumura
+Dialogue: 0,0:02:56.69,0:02:59.86,Main,Sign,0000,0000,0000,,{\fnCourier New\b1\shad0\bord1\an9\fs18\fad(480,1)\c&H90DFB9&\pos(607.827,253.212)}One of the Four\NHottie Kings\Nof Class 6-2
+Dialogue: 0,0:02:59.85,0:03:02.69,Main,Sara,0000,0000,0000,,Cram school? I don't go to cram school.
+Dialogue: 0,0:03:03.00,0:03:04.52,Main,Okumura,0000,0000,0000,,Then do you have a private tutor?
+Dialogue: 0,0:03:04.52,0:03:07.15,Main,Sara,0000,0000,0000,,I don't currently have a private tutor, no.
+Dialogue: 0,0:03:07.45,0:03:12.03,Main,Okumura,0000,0000,0000,,I don't believe it... I never thought \Nanyone would beat me in math.
+Dialogue: 0,0:03:12.03,0:03:14.27,Main,Okumura,0000,0000,0000,,People hate me for my rotten personality.
+Dialogue: 0,0:03:14.27,0:03:17.51,Main,Okumura,0000,0000,0000,,My looks and academics are all I have,\Nso if you take my academics,
+Dialogue: 0,0:03:17.51,0:03:19.15,Main,Okumura,0000,0000,0000,,what do I have left?
+Dialogue: 0,0:03:19.89,0:03:22.42,Main,Sara,0000,0000,0000,,Now, don't be so glum.
+Dialogue: 0,0:03:22.42,0:03:25.60,Main,Sara,0000,0000,0000,,I would have had a harder time\Nin any other subject.
+Dialogue: 0,0:03:25.60,0:03:28.42,Main,Okumura,0000,0000,0000,,R-Really? Thank goodness.
+Dialogue: 0,0:03:28.42,0:03:30.89,Main - Italics,Yasunaga,0000,0000,0000,,She can even be thoughtful.
+Dialogue: 0,0:03:30.89,0:03:32.29,Main - Italics,Yasunaga,0000,0000,0000,,Not bad!
+Dialogue: 0,0:03:32.90,0:03:35.93,Main,Okumura,0000,0000,0000,,I've never met a lady as wise as you!
+Dialogue: 0,0:03:36.33,0:03:38.16,Main,Okumura,0000,0000,0000,,Please go out with me!
+Dialogue: 0,0:03:38.64,0:03:43.82,Main,Sara,0000,0000,0000,,That's rather sudden, but your \Npromptness rates highly with me.
+Dialogue: 0,0:03:43.82,0:03:46.45,Main,Sara,0000,0000,0000,,Let us begin by being friends.
+Dialogue: 0,0:03:46.45,0:03:47.65,Main,Okumura,0000,0000,0000,,A-All right!
+Dialogue: 0,0:03:48.04,0:03:50.63,Main,Okumura,0000,0000,0000,,I swear that I'll capture your heart!
+Dialogue: 0,0:03:50.63,0:03:54.57,Main,Sara,0000,0000,0000,,Indeed. I look forward to it, Hideto Okumura.
+Dialogue: 0,0:03:54.57,0:03:57.55,Main,Okumura,0000,0000,0000,,Wait, I didn't tell you my name, did I?
+Dialogue: 0,0:03:57.55,0:03:59.89,Main,Sara,0000,0000,0000,,Before entering the classroom this morning,
+Dialogue: 0,0:03:59.89,0:04:04.66,Main,Sara,0000,0000,0000,,I looked at the class photo to memorize\N everyone's names and faces.
+Dialogue: 0,0:04:04.66,0:04:06.82,Main,Okumura,0000,0000,0000,,Wow. You're amazing.
+Dialogue: 0,0:04:07.56,0:04:11.13,Main,Yasunaga,0000,0000,0000,,Say, Kusanagi-san, why don't we hang out?
+Dialogue: 0,0:04:11.13,0:04:15.07,Main,Sara,0000,0000,0000,,You're Yayoi Yasunaga, Yoko Chikada,\N and Shizuka Tsuyama.
+Dialogue: 0,0:04:15.07,0:04:16.24,Main,Sara,0000,0000,0000,,I would love to.
+Dialogue: 0,0:04:16.24,0:04:19.42,Main,Tsuyama,0000,0000,0000,,Wow, she really did memorize our names!
+Dialogue: 0,0:04:19.42,0:04:22.33,Main,Chikada,0000,0000,0000,,Where did you used to live, Kusanagi-san?
+Dialogue: 0,0:04:22.33,0:04:26.37,Main,Sara,0000,0000,0000,,I lived alone with my mother\N in a faraway land.
+Dialogue: 0,0:04:26.37,0:04:31.28,Main,Sara,0000,0000,0000,,She recently passed, and now I'm here \Nwith my father, who lives in Gifu.
+Dialogue: 0,0:04:31.55,0:04:33.62,Main,Chikada,0000,0000,0000,,Must be hard.
+Dialogue: 0,0:04:33.62,0:04:36.75,Main,Sara,0000,0000,0000,,'Tis nothing. Life in this \Ncountry is quite enjoyable.
+Dialogue: 0,0:04:36.75,0:04:39.08,Main,Sara,0000,0000,0000,,I also get along with my father,
+Dialogue: 0,0:04:39.53,0:04:42.04,Main,Sara,0000,0000,0000,,though I worry, since he's such a pushover.
+Dialogue: 0,0:04:42.04,0:04:45.27,Main,Tsuyama,0000,0000,0000,,Huh! So, what does your father do?
+Dialogue: 0,0:04:45.27,0:04:46.46,Main,Sara,0000,0000,0000,,He's a detective.
+Dialogue: 0,0:04:46.46,0:04:50.54,Main - Top,Miyazaki,0000,0000,0000,,A detective? Your dad's a detective? For real?
+Dialogue: 0,0:04:47.51,0:04:50.56,Main,Sign,0000,0000,0000,,{\fnCourier New\b1\shad0\bord1\fad(480,1)\c&H76D5E7&\pos(271.16,277.975)}Kotaro Miyazaki
+Dialogue: 0,0:04:47.51,0:04:50.56,Main,Sign,0000,0000,0000,,{\fnCourier New\b1\shad0\bord1\an7\fs14\fad(480,1)\c&H76D5E7&\pos(426.685,307.497)}One of the Four Hottie\NKings of Class 6-2
+Dialogue: 0,0:04:50.54,0:04:51.54,Main,Sara,0000,0000,0000,,For real.
+Dialogue: 0,0:04:51.54,0:04:53.76,Main,Miyazaki,0000,0000,0000,,Whoa! That's totally awesome!
+Dialogue: 0,0:04:54.86,0:04:56.21,Main,Sara,0000,0000,0000,,Isn't it, though?
+Dialogue: 0,0:04:56.21,0:04:58.85,Main,Sara,0000,0000,0000,,By the way, what are you lot doing?
+Dialogue: 0,0:04:58.85,0:05:00.56,Main,Miyazaki,0000,0000,0000,,Never heard of a ruler battle?
+Dialogue: 0,0:05:00.56,0:05:01.76,Main,Sara,0000,0000,0000,,Rule battle?
+Dialogue: 0,0:05:01.76,0:05:03.05,Main,Miyazaki,0000,0000,0000,,{\i1}Ruler{\i0} battle!
+Dialogue: 0,0:05:03.05,0:05:04.89,Main,Sara,0000,0000,0000,,And what is this "ruler battle"?
+Dialogue: 0,0:05:04.89,0:05:06.60,Main,Miyazaki,0000,0000,0000,,We battle with rulers!
+Dialogue: 0,0:05:06.60,0:05:08.70,Main,Sara,0000,0000,0000,,You keep talking but manage to say nothing.
+Dialogue: 0,0:05:09.59,0:05:13.53,Main,Miyazaki,0000,0000,0000,,You go like this... and if you knock off \Nthe other guy's ruler, you win!
+Dialogue: 0,0:05:13.53,0:05:16.50,Main,Sara,0000,0000,0000,,Oho, that seems rather amusing.
+Dialogue: 0,0:05:16.83,0:05:18.30,Main,Miyazaki,0000,0000,0000,,You want in?
+Dialogue: 0,0:05:18.30,0:05:18.97,Main,Sara,0000,0000,0000,,Indeed.
+Dialogue: 0,0:05:18.97,0:05:23.79,Main,Yasunaga,0000,0000,0000,,Excuse me, Miyazaki-san. \NKusanagi-san was talking to us.
+Dialogue: 0,0:05:23.79,0:05:27.38,Main,Sara,0000,0000,0000,,Then why don't we all \Njoin in ruler battle?
+Dialogue: 0,0:05:23.80,0:05:27.38,Main,Sign,0000,0000,0000,,{\fnComic Sans MS\fs14\shad0\bord0\pos(274.286,185.429)\c&H343C39&\b1}Hida Beef
+Dialogue: 0,0:05:27.66,0:05:31.09,Main,Chikada,0000,0000,0000,,We're not really interested \Nin childish games like that.
+Dialogue: 0,0:05:31.09,0:05:33.82,Main,Sara,0000,0000,0000,,Then I guess I will be \Nthe only one participating.
+Dialogue: 0,0:05:34.57,0:05:35.22,Main,Sara,0000,0000,0000,,Hup!
+Dialogue: 0,0:05:36.06,0:05:37.77,Main,Boy A,0000,0000,0000,,She managed it from that far?!
+Dialogue: 0,0:05:38.14,0:05:38.77,Main,Sara,0000,0000,0000,,Take that!
+Dialogue: 0,0:05:39.54,0:05:41.23,Main,Boy B,0000,0000,0000,,She got me again!
+Dialogue: 0,0:05:41.23,0:05:42.11,Main,Sara,0000,0000,0000,,Hiyah!
+Dialogue: 0,0:05:43.98,0:05:46.32,Main,Boy C,0000,0000,0000,,How is your control that good?
+Dialogue: 0,0:05:46.32,0:05:49.16,Main,Sara,0000,0000,0000,,I am quite confident \Nin my mathematical abilities.
+Dialogue: 0,0:05:49.16,0:05:50.36,Main,Boy C,0000,0000,0000,,What's that mean?
+Dialogue: 0,0:05:50.73,0:05:55.35,Main,Okumura,0000,0000,0000,,It means Kusanagi-san is able to calculate\Nwhere to flick on the ruler
+Dialogue: 0,0:05:55.35,0:05:58.19,Main,Okumura,0000,0000,0000,,and at what angle to send it\Nin the right direction
+Dialogue: 0,0:05:58.19,0:06:00.08,Main,Okumura,0000,0000,0000,,with precise force.
+Dialogue: 0,0:06:00.08,0:06:02.51,Main,Miyazaki,0000,0000,0000,,I have no idea what you just said, \Nbut that rules!
+Dialogue: 0,0:06:02.51,0:06:05.54,Main,Miyazaki,0000,0000,0000,,I've never met a girl that's \Nbetter than me at ruler battles!
+Dialogue: 0,0:06:05.54,0:06:07.26,Main,Miyazaki,0000,0000,0000,,Let's get married!
+Dialogue: 0,0:06:07.80,0:06:10.17,Main,Sara,0000,0000,0000,,You are also quite prompt.
+Dialogue: 0,0:06:10.17,0:06:12.22,Main,Sara,0000,0000,0000,,Let us start off as friends.
+Dialogue: 0,0:06:13.10,0:06:16.93,Main,English Teacher,0000,0000,0000,,Now then, Mr. Konta! First speech!
+Dialogue: 0,0:06:17.50,0:06:18.74,Main,Konta,0000,0000,0000,,Yes!
+Dialogue: 0,0:06:18.73,0:06:22.40,Main,Sign,0000,0000,0000,,{\fnCourier New\b1\shad0\bord1\fad(480,1)\c&HD68BBB&\pos(320.303,278.546)}Hideyoshi Konta
+Dialogue: 0,0:06:18.73,0:06:22.40,Main,Sign,0000,0000,0000,,{\fnCourier New\b1\shad0\bord1\an9\fs18\fad(480,1)\c&HD68BBB&\pos(607.827,253.212)}One of the Four\NHottie Kings\Nof Class 6-2
+Dialogue: 0,0:06:18.74,0:06:22.95,Main - Top,Konta,0000,0000,0000,,I speak English very, very good! \NOh, so very, very good!
+Dialogue: 0,0:06:22.40,0:06:29.45,Main,Sign,0000,0000,0000,,{\fad(1,440)\fnArial\b1\fs18\shad0\blur2\3c&H3C3C3C&\pos(320,303.286)}*Actually hate speech in fluent English that's unbearable to listen to
+Dialogue: 1,0:06:22.95,0:06:24.27,Main,Boy D,0000,0000,0000,,Awesome!
+Dialogue: 0,0:06:22.95,0:06:28.90,Main - Top,Konta,0000,0000,0000,,Extremely very, very good! \NFor real very, very good!
+Dialogue: 1,0:06:24.27,0:06:27.36,Main,Girl,0000,0000,0000,,I have no idea what he said, but he's great!
+Dialogue: 1,0:06:27.36,0:06:29.74,Main,Miyazaki,0000,0000,0000,,Dude's English is very, very good.
+Dialogue: 0,0:06:30.18,0:06:35.95,Main,English Teacher,0000,0000,0000,,Next up, let's have the transfer student, \NMiss Kusanagi, do an easy self intro.
+Dialogue: 0,0:06:35.95,0:06:38.10,Main,English Teacher,0000,0000,0000,,Are you up for the challenge?
+Dialogue: 0,0:06:38.10,0:06:41.13,Main,Sara,0000,0000,0000,,Indeed, I am always up for a challenge.
+Dialogue: 0,0:06:43.01,0:06:46.21,Main,Sara,0000,0000,0000,,This is a short skit I call "Sushi Shop."
+Dialogue: 0,0:06:46.21,0:06:47.17,Main - Italics,Yasunaga,0000,0000,0000,,Huh?!
+Dialogue: 0,0:06:47.17,0:06:49.78,Main,Sara,0000,0000,0000,,That was delicious! How much?
+Dialogue: 0,0:06:49.78,0:06:51.01,Main,Sara,0000,0000,0000,,Here's your hamachi!
+Dialogue: 0,0:06:51.01,0:06:52.42,Main,Sara,0000,0000,0000,,No, I'm asking how much (ikura).
+Dialogue: 0,0:06:52.42,0:06:53.40,Main,Sara,0000,0000,0000,,Here's your ikura!
+Dialogue: 0,0:06:53.40,0:06:55.02,Main,Sara,0000,0000,0000,,No, no! {\i1}How much{\i0}?
+Dialogue: 0,0:06:55.02,0:06:56.39,Main,Sara,0000,0000,0000,,Here's your hamachi!
+Dialogue: 0,0:06:56.39,0:06:59.39,Main,Sara,0000,0000,0000,,No! How much is it (ikura deska)?!
+Dialogue: 0,0:06:59.39,0:07:01.86,Main,Sara,0000,0000,0000,,No, this is hamachi!
+Dialogue: 0,0:07:02.16,0:07:04.43,Main,Sara,0000,0000,0000,,Yeah, I'm done with this!
+Dialogue: 0,0:07:04.43,0:07:06.33,Main,Sara,0000,0000,0000,,Thank you very much.
+Dialogue: 0,0:07:07.51,0:07:11.29,Main - Italics,Yasuanga,0000,0000,0000,,Her pronunciation was a mess,\Nand that wasn't even an introduction,
+Dialogue: 0,0:07:11.29,0:07:14.56,Main - Italics,Yasuanga,0000,0000,0000,,but the nerve to pull a skit \Nout of nowhere is incredible.
+Dialogue: 0,0:07:14.56,0:07:16.27,Main - Italics,Yasuanga,0000,0000,0000,,What's with her?
+Dialogue: 0,0:07:17.18,0:07:21.76,Main - Top,Konta,0000,0000,0000,,I speak English very, very good! \NOh, so very, very good!
+Dialogue: 0,0:07:17.29,0:07:24.79,Main,Sign,0000,0000,0000,,{\fnArial\fs12\shad0\blur2\3c&H3C3C3C&\pos(320,299)}I'm shocked to find such a cute and funny girl living in our island nation! Please be my girlfriend!
+Dialogue: 0,0:07:21.76,0:07:25.03,Main - Top,Konta,0000,0000,0000,,Extremely very, very good! \NLike, for real very, very good!
+Dialogue: 0,0:07:25.03,0:07:28.38,Main,Sara,0000,0000,0000,,I haven't the slightest what you're \Nsaying, but I think I get the gist.
+Dialogue: 0,0:07:25.03,0:07:29.75,Main - Top,Konta,0000,0000,0000,,Extremely for real very, very good!
+Dialogue: 0,0:07:28.38,0:07:29.75,Main,Sara,0000,0000,0000,,Let's start off as friends.
+Dialogue: 0,0:07:30.07,0:07:31.21,Main,Konta,0000,0000,0000,,Girlfriend?!
+Dialogue: 0,0:07:31.21,0:07:33.96,Main,Sara,0000,0000,0000,,Nay. Just friends.
+Dialogue: 0,0:07:34.77,0:07:36.61,Main,Class Lead,0000,0000,0000,,Let's eat.
+Dialogue: 0,0:07:36.61,0:07:39.23,Main,All,0000,0000,0000,,Let's eat.
+Dialogue: 0,0:07:40.40,0:07:41.66,Main,Sara,0000,0000,0000,,Hmm...
+Dialogue: 0,0:07:42.23,0:07:44.19,Main,Sign,0000,0000,0000,,{\fnARial\fs8\shad0\b1\pos(415.429,260.285)\3c&H2325DF&}Every Morning Milk
+Dialogue: 0,0:07:42.24,0:07:44.18,Main,Sara,0000,0000,0000,,Why milk?
+Dialogue: 0,0:07:44.52,0:07:47.14,Main,Miyazaki,0000,0000,0000,,If you don't like milk, \Nwant me to drink yours?
+Dialogue: 0,0:07:47.14,0:07:51.60,Main,Sara,0000,0000,0000,,I don't dislike milk, but why have they\N paired it with white rice?
+Dialogue: 0,0:07:52.74,0:07:54.48,Main - Top + Italics,Yasunaga,0000,0000,0000,,You amateur.
+Dialogue: 0,0:07:53.86,0:08:06.79,Main,Sign,0000,0000,0000,,{\fad(470,1)\fnArial\b1\fs8\shad0\pos(320,311)\3c&H171816&}Hatsushimo: A type of rice that is mostly produced in the Mino area of Gifu Prefecture. Each grain is big, and texturally, it's firm and not very sticky.\NIt also has the perfect amount of sweetness. Because it's delicious even when cold, it's perfect for bento, as well as sushi rice and fried rice.\NIt's also an excellent base for Japanese sake.
+Dialogue: 0,0:07:54.48,0:07:57.47,Main - Top + Italics,Yasunaga,0000,0000,0000,,All school lunches in Gifu City\N use Hatsushimo.
+Dialogue: 0,0:07:57.47,0:08:02.88,Main - Top + Italics,Yasunaga,0000,0000,0000,,Be it with milk, juice, bread, or even pasta,\NHatsushimo pairs perfectly with any dish.
+Dialogue: 0,0:08:02.88,0:08:06.46,Main - Top + Italics,Yasunaga,0000,0000,0000,,You could even have a side of \NKoshihikari rice with your Hatsushimo.
+Dialogue: 0,0:08:07.10,0:08:10.10,Main,Sara,0000,0000,0000,,Then again, I suppose some people\Nenjoy rice porridge made with milk.
+Dialogue: 0,0:08:12.19,0:08:13.81,Main,Sara,0000,0000,0000,,'Tis not bad!
+Dialogue: 0,0:08:13.81,0:08:15.52,Main - Italics,Yasunaga,0000,0000,0000,,She's so open-minded!
+Dialogue: 0,0:08:15.52,0:08:18.21,Main - Italics,Yasunaga,0000,0000,0000,,And she's really good at using chopsticks!
+Dialogue: 0,0:08:18.21,0:08:22.20,Main,Miyazaki,0000,0000,0000,,You eat super fast! Were you that hungry?
+Dialogue: 0,0:08:22.20,0:08:27.52,Main,Sara,0000,0000,0000,,Indeed. My family is poor, so we \Ndon't get much for breakfast.
+Dialogue: 0,0:08:25.65,0:08:28.96,Main,Sign,0000,0000,0000,,{\fad(1,370)\fnARial\fs8\shad0\b1\3c&H2325DF&\pos(453.714,150.571)}Every Morning Milk
+Dialogue: 0,0:08:29.82,0:08:32.61,Main,Sign,0000,0000,0000,,{\fnCourier New\b1\shad0\bord1\fad(480,1)\c&HECDB94&\pos(390.303,278.546)}Mahiro Iino
+Dialogue: 0,0:08:29.82,0:08:32.61,Main,Sign,0000,0000,0000,,{\fnCourier New\b1\shad0\bord1\an7\fs12\fad(480,1)\c&HECDB94&\pos(38.113,310.355)}One of the Four Hottie\NKings of Class 6-2
+Dialogue: 0,0:08:30.02,0:08:32.61,Main - Top,Boy D,0000,0000,0000,,Iino-san, who only comes to school to eat,
+Dialogue: 0,0:08:32.61,0:08:34.89,Main,Boy D,0000,0000,0000,,just gave his dessert to someone else?
+Dialogue: 0,0:08:34.89,0:08:37.06,Main,Girl A,0000,0000,0000,,He's basically asking her out!
+Dialogue: 0,0:08:37.29,0:08:39.06,Main,Sara,0000,0000,0000,,What's with this mandarin?
+Dialogue: 0,0:08:39.06,0:08:40.65,Main,Iino,0000,0000,0000,,Y-You can have it.
+Dialogue: 0,0:08:40.65,0:08:44.51,Main,Sara,0000,0000,0000,,Is this some kind of pity gesture?
+Dialogue: 0,0:08:44.51,0:08:50.45,Main,Iino,0000,0000,0000,,I-I really like people who l-look\N like they really enjoy their food.
+Dialogue: 0,0:08:50.45,0:08:54.92,Main,Sara,0000,0000,0000,,Ah, I see! I also like people\Nwho enjoy their food.
+Dialogue: 0,0:08:56.70,0:09:00.81,Main,Okumura,0000,0000,0000,,Ah, our lunches are perfectly balanced\N nutritionally yet again today!
+Dialogue: 0,0:09:00.81,0:09:02.49,Main,Miyazaki,0000,0000,0000,,Our school lunch is so good!
+Dialogue: 0,0:09:02.49,0:09:04.61,Main,Miyazaki,0000,0000,0000,,It's super-ultra-hyper miraculously delicious!
+Dialogue: 0,0:09:04.61,0:09:08.02,Main,Konta,0000,0000,0000,,Oh, yummy! Delicious! Tasty!
+Dialogue: 0,0:09:08.02,0:09:14.12,Main - Italics,Yasunaga,0000,0000,0000,,No way. Each one of our Four Hottie Kings\N has fallen for Kusanagi-san.
+Dialogue: 0,0:09:15.29,0:09:18.59,Main,Sara,0000,0000,0000,,Such lively lunchtimes make for great fun!
+Dialogue: 0,0:09:18.92,0:09:22.04,Main,Tsuyama,0000,0000,0000,,Don't you think the transfer's \Ngetting a little ahead of herself?
+Dialogue: 0,0:09:22.04,0:09:25.37,Main,Chikada,0000,0000,0000,,She totally is. \NThat girl's definitely a hussy.
+Dialogue: 0,0:09:25.37,0:09:27.09,Main,Yasunaga,0000,0000,0000,,Hey, what does "hussy" mean?
+Dialogue: 0,0:09:27.09,0:09:31.44,Main,Chikada,0000,0000,0000,,No idea, but my dad calls my mom \Nthat all the time when he's mad.
+Dialogue: 0,0:09:33.81,0:09:36.13,Main,Yasunaga,0000,0000,0000,,Yeah, she might be getting ahead of herself.
+Dialogue: 0,0:09:36.13,0:09:37.50,Main,Yasunaga,0000,0000,0000,,As the children's chairwoman,
+Dialogue: 0,0:09:37.50,0:09:40.99,Main,Yasunaga,0000,0000,0000,,I guess I'm going to have\N to give this hussy a warning.
+Dialogue: 0,0:09:53.35,0:09:54.70,Main,Yasunaga,0000,0000,0000,,Here they come!
+Dialogue: 0,0:09:56.22,0:10:00.58,Main,Tsuyama,0000,0000,0000,,Hrgh! My stomach hurts all of a sudden.
+Dialogue: 0,0:10:00.58,0:10:03.55,Main,Chikada,0000,0000,0000,,Oh no! I'll take her to the nurse's office,
+Dialogue: 0,0:10:03.55,0:10:06.88,Main,Chikada,0000,0000,0000,,so you get the hula hoops\N and go on without us, Kusanagi-san.
+Dialogue: 0,0:10:06.88,0:10:10.33,Main,Sara,0000,0000,0000,,Will you be all right? I can go with you.
+Dialogue: 0,0:10:10.33,0:10:14.04,Main,Tsuyama,0000,0000,0000,,I'm fine. I think Yasunaga-san's \Nwaiting for you.
+Dialogue: 0,0:10:14.04,0:10:15.03,Main,Sara,0000,0000,0000,,Very well.
+Dialogue: 0,0:10:23.75,0:10:27.74,Main,Sara,0000,0000,0000,,Hello? There's still someone in here!
+Dialogue: 0,0:10:27.74,0:10:31.87,Main - Italics,Yasunaga,0000,0000,0000,,I'll let you out when our lunch break is over,\N so you can think about what you've done.
+Dialogue: 0,0:10:28.26,0:10:29.58,Main - Top,Sara,0000,0000,0000,,Hello?
+Dialogue: 0,0:10:29.98,0:10:31.87,Main - Top,Sara,0000,0000,0000,,Hello?
+Dialogue: 0,0:10:31.87,0:10:37.28,Main,Sara,0000,0000,0000,,Hello? Oh well. What recourse do I have?
+Dialogue: 0,0:10:42.45,0:10:45.41,Main,Sara,0000,0000,0000,,Oh, you three are still here.
+Dialogue: 0,0:10:45.41,0:10:47.05,Main - Top,Chikada,0000,0000,0000,,Did you actually snib the door?
+Dialogue: 0,0:10:45.91,0:10:48.37,Main,Sign,0000,0000,0000,,{\fad(270,1)\fnArial\b1\fs18\shad0\blur2\pos(320,311)\3c&H3C3C3C&}"Snib the door": Gifu dialect. Means to lock the door.
+Dialogue: 0,0:10:47.05,0:10:48.38,Main - Top,Yasunaga,0000,0000,0000,,I did!
+Dialogue: 0,0:10:48.38,0:10:52.70,Main,Sara,0000,0000,0000,,Let's hurry and go play. \NLunch will be over before long.
+Dialogue: 0,0:10:52.70,0:10:55.80,Main,Yasunaga,0000,0000,0000,,K-Kusanagi-san, you're not mad?
+Dialogue: 0,0:10:56.60,0:11:00.40,Main,Sara,0000,0000,0000,,There's hardly any point in getting \Nangry over childish pranks.
+Dialogue: 0,0:11:00.40,0:11:01.83,Main,Yasunaga,0000,0000,0000,,Pranks?
+Dialogue: 0,0:11:01.83,0:11:04.88,Main,Sara,0000,0000,0000,,I can gather why you decided to do this,
+Dialogue: 0,0:11:04.88,0:11:10.71,Main,Sara,0000,0000,0000,,but it'd be far more constructive to better \Nyourselves than drag others down.
+Dialogue: 0,0:11:12.36,0:11:13.93,Main - Italics,Yasunaga,0000,0000,0000,,Her kindness is on another level.
+Dialogue: 0,0:11:13.93,0:11:16.12,Main - Italics,Yasunaga,0000,0000,0000,,Everything about her is.
+Dialogue: 0,0:11:17.40,0:11:20.68,Main,Yasunaga,0000,0000,0000,,Kusanagi-san... No, Sara Kusanagi-sama.
+Dialogue: 0,0:11:20.68,0:11:21.52,Main,Sara,0000,0000,0000,,Hmm?
+Dialogue: 0,0:11:22.05,0:11:24.86,Main,Yasunaga,0000,0000,0000,,Please make me your dog, Sara-sama!
+Dialogue: 0,0:11:24.86,0:11:26.82,Main,Sara,0000,0000,0000,,Huh? What are you talking about?
+Dialogue: 0,0:11:26.82,0:11:31.35,Main,Yasunaga,0000,0000,0000,,You can make me your dog, your gofer, your \Nminion, your retainer, your slave! Anything!
+Dialogue: 0,0:11:31.35,0:11:35.80,Main,Yasunaga,0000,0000,0000,,Please allow me to stay by your side!\NI'll do anything!
+Dialogue: 0,0:11:36.13,0:11:37.77,Main,Sara,0000,0000,0000,,Couldn't you just be my friend?
+Dialogue: 0,0:11:37.77,0:11:41.63,Main,Yasunaga,0000,0000,0000,,I wouldn't dare call myself \Nyour friend, Sara-sama!
+Dialogue: 0,0:11:41.63,0:11:45.98,Main,Yasunaga,0000,0000,0000,,I want to serve you and grow as a person!
+Dialogue: 0,0:11:45.98,0:11:51.20,Main,Sara,0000,0000,0000,,Er, I honestly couldn't care less \Nabout your growth as a person...
+Dialogue: 0,0:11:54.95,0:12:01.92,Main,Sara,0000,0000,0000,,Oh, very well. Yayoi Yasunaga, \NI hereby dub thee my retainer.
+Dialogue: 0,0:12:01.92,0:12:03.74,Main,Sara,0000,0000,0000,,Do your best.
+Dialogue: 0,0:12:04.54,0:12:06.35,Main,Yasunaga,0000,0000,0000,,Yes, my lord!
+Dialogue: 0,0:12:06.35,0:12:08.06,Main,Tsuyama and Chikaida,0000,0000,0000,,Yes, my lord!
+Dialogue: 0,0:12:08.87,0:12:11.33,Main,Sign,0000,0000,0000,,{\fad(190,1)\fnArial\b1\fay.05\fs14\c&HFAF7E8&\3c&HB6924F&\4c&HB6924F&\pos(299.333,128.667)}Kaburaya Detective Agency
+Dialogue: 0,0:12:08.87,0:12:11.33,Main,Sign,0000,0000,0000,,{\fad(100,1)\fnArial\b1\shad0\fay.03\fs8\c&H5D262D&\an8\3c&H356EA3&\blur2\4c&HBE9546&\pos(322.762,242.285)}RAICHO
+Dialogue: 0,0:12:11.60,0:12:14.83,Main,Sosuke,0000,0000,0000,,School should be over soon.
+Dialogue: 0,0:12:14.83,0:12:18.04,Main,Sosuke,0000,0000,0000,,I hope Sara didn't stand out \Ntoo much in a bad way.
+Dialogue: 0,0:12:19.13,0:12:20.53,Main,Sara,0000,0000,0000,,I'm back!
+Dialogue: 0,0:12:20.53,0:12:21.80,Main,Sosuke,0000,0000,0000,,Hey, welcome home.
+Dialogue: 0,0:12:21.80,0:12:24.02,Main,Sosuke,0000,0000,0000,,How was your first day of school?
+Dialogue: 0,0:12:24.02,0:12:28.14,Main,Sara,0000,0000,0000,,It was quite fun. Also, the \Nschool lunches are delicious.
+Dialogue: 0,0:12:28.14,0:12:29.22,Main,Sosuke,0000,0000,0000,,That's good to hear.
+Dialogue: 0,0:12:29.50,0:12:31.64,Main,Sosuke,0000,0000,0000,,Did you run into any trouble?
+Dialogue: 0,0:12:31.64,0:12:32.68,Main,Sara,0000,0000,0000,,None at all!
+Dialogue: 0,0:12:32.68,0:12:37.89,Main,Sara,0000,0000,0000,,I have successfully spent my day as a \Ncompletely normal grade school student.
+Dialogue: 0,0:12:38.14,0:12:39.36,Main,Sosuke,0000,0000,0000,,Did you make any friends?
+Dialogue: 0,0:12:39.36,0:12:44.82,Main,Sara,0000,0000,0000,,Indeed! I believe I have made four \Nboyfriends and three retainers!
+Dialogue: 0,0:12:46.00,0:12:48.36,Main,Sosuke,0000,0000,0000,,You sure nothing happened?
+Dialogue: 0,0:12:49.03,0:12:52.50,Main,Sign,0000,0000,0000,,{\fnTimes New Roman\fs8\shad0\b1\pos(122,200.666)\c&H000000&\3c&HA9AABA&}Gifu Municipal\NSawara Middle School
+Dialogue: 0,0:12:49.74,0:12:54.46,Main,Sign,0000,0000,0000,,{\fad(440,1)\bord3\fnCourier New\an3\b1\shad0\fs16\pos(608.686,289.107)}#{\c&H7B70E5&}Detective{\c&HFFFFFF&}Awakening
+Dialogue: 0,0:12:52.78,0:12:54.54,Main - Top + Italics,Yuna,0000,0000,0000,,Now I've gone and done it...
+Dialogue: 0,0:12:55.21,0:13:00.41,Flashback,Yuna,0000,0000,0000,,How dare you deceive me like this?!
+Dialogue: 0,0:13:00.41,0:13:02.31,Flashback,Student B,0000,0000,0000,,This chick's crazy.
+Dialogue: 0,0:13:02.31,0:13:04.03,Flashback,Student C,0000,0000,0000,,Definitely keeping my distance.
+Dialogue: 0,0:13:04.99,0:13:06.68,Main - Italics,Yuna,0000,0000,0000,,This is all Sara's fault.
+Dialogue: 1,0:13:06.68,0:13:10.46,Main - Italics,Yuna,0000,0000,0000,,Worse yet, she's apparently having\N a great time in grade school.
+Dialogue: 0,0:13:08.01,0:13:10.47,Main,Sign,0000,0000,0000,,{\pos(231.429,19.714)\fnArial\fs16\b1\shad0\blur2\3c&H6887EA&\frx28\fry352}Sara
+Dialogue: 0,0:13:08.01,0:13:10.47,Main,Sign,0000,0000,0000,,{\fnArial\fs12\b1\shad0\3c&HFCFFFC&\c&H295CE9&\frx25\frz0\pos(330.859,67.141)}My first day at grade school was so fun!\NThe school lunch was so good!
+Dialogue: 0,0:13:08.01,0:13:10.47,Main,Sign,0000,0000,0000,,{\fnArial\fs18\b1\shad0\3c&HFCFFFC&\c&H181E12&\frx25\frz0\pos(383.43,239.141)}Huh...
+Dialogue: 0,0:13:10.46,0:13:13.82,Main - Italics,Yuna,0000,0000,0000,,I mean, it wouldn't kill \Nher to apologize, would it?
+Dialogue: 0,0:13:13.82,0:13:17.77,Main,Yuna,0000,0000,0000,,Why am I the one stuck feeling\Nso frustrated and awkward?!
+Dialogue: 0,0:13:18.33,0:13:21.04,Main - Italics,Yuna,0000,0000,0000,,What was even the point \Nof me transferring?
+Dialogue: 0,0:13:21.86,0:13:23.73,Main,Kamata,0000,0000,0000,,Come on, hurry it up.
+Dialogue: 0,0:13:23.73,0:13:26.16,Main,Seto,0000,0000,0000,,Our break's going to end soon.
+Dialogue: 0,0:13:26.16,0:13:26.79,Main,Imahariyama,0000,0000,0000,,P-Please no...
+Dialogue: 0,0:13:26.79,0:13:28.20,Main,Noda,0000,0000,0000,,Did you say something?
+Dialogue: 0,0:13:28.46,0:13:29.39,Main,Kamata,0000,0000,0000,,Go on!
+Dialogue: 0,0:13:29.39,0:13:29.78,Main,Imahariyama,0000,0000,0000,,No!
+Dialogue: 0,0:13:29.78,0:13:31.99,Main,Imahariyama,0000,0000,0000,,I'm sorry! Please! Forgive me!
+Dialogue: 0,0:13:32.26,0:13:33.97,Main,Seto,0000,0000,0000,,What are you apologizing for?
+Dialogue: 0,0:13:33.97,0:13:36.04,Main,Kamata,0000,0000,0000,,Did you do something bad?
+Dialogue: 0,0:13:36.04,0:13:37.71,Main,Kamata,0000,0000,0000,,Guess we need to punish you, then.
+Dialogue: 0,0:13:37.71,0:13:38.56,Main,Imahariyama,0000,0000,0000,,No!
+Dialogue: 0,0:13:38.56,0:13:41.73,Main - Italics,Yuna,0000,0000,0000,,I guess there's bullying at this school too.
+Dialogue: 0,0:13:44.93,0:13:46.73,Main,Noda,0000,0000,0000,,Crap, someone's in here.
+Dialogue: 0,0:13:46.73,0:13:48.07,Main,Kamata,0000,0000,0000,,Tch. Let's go.
+Dialogue: 0,0:13:50.31,0:13:52.47,Main,Yuna,0000,0000,0000,,Are they bullying you?
+Dialogue: 1,0:13:52.47,0:13:54.14,Main,Imahariyama,0000,0000,0000,,N-No!
+Dialogue: 1,0:13:56.40,0:13:57.41,Main - Top + Italics,Kamata,0000,0000,0000,,Go on!
+Dialogue: 1,0:13:57.41,0:13:58.06,Main - Top + Italics,Imahariyama,0000,0000,0000,,No!
+Dialogue: 1,0:13:58.06,0:13:59.91,Main - Top + Italics,Imahariyama,0000,0000,0000,,I'm sorry! Please! Forgive me!
+Dialogue: 0,0:13:58.94,0:14:04.15,Main,Sign,0000,0000,0000,,{\fnComic Sans MS\fs14\shad0\3c&HD5CC67&\c&H58544D&\b1\frz8.055\pos(495.428,115.143)}Let's keep the {\c&H89DFBE&}toilets {\c&H58544D&}clean.
+Dialogue: 0,0:13:58.94,0:14:04.15,Main,Sign,0000,0000,0000,,{\fnArial\fs8\shad0\pos(30.285,110)\c&H43424C&\3c&HF4F4F7&}Don't flush\Nanything other\Nthan toilet paper
+Dialogue: 1,0:13:59.91,0:14:01.65,Main - Top + Italics,Seto,0000,0000,0000,,What are you apologizing for?
+Dialogue: 0,0:13:59.91,0:14:03.39,Main - Italics,Yuna,0000,0000,0000,,I ended up recording them without \Nthinking, but what should I do?
+Dialogue: 1,0:14:01.65,0:14:03.39,Main - Top + Italics,Kamata,0000,0000,0000,,Did you do something bad?
+Dialogue: 0,0:14:04.15,0:14:06.28,Main,Sign,0000,0000,0000,,{\fnArial\b1\fay.5\shad0\pos(340,95.143)\c&HD9D3C5&\3c&H372C2C&}Class 1-3
+Dialogue: 0,0:14:06.29,0:14:10.44,Main,Imahariyama,0000,0000,0000,,"I see, I see. So that's how you are."
+Dialogue: 0,0:14:10.44,0:14:12.78,Main - Italics,Yuna,0000,0000,0000,,That voice... It's definitely her.
+Dialogue: 0,0:14:13.27,0:14:16.70,Main - Top + Italics,Yuna,0000,0000,0000,,Third on the roster, Mizuki Imahariyama.
+Dialogue: 0,0:14:13.33,0:14:17.25,Main,Sign,0000,0000,0000,,{\fad(350,1)\fnCourier New\b1\shad0\bord1\c&HFFFFFF&\pos(317.93,284.858)}Mizuki Imahariyama
+Dialogue: 0,0:14:17.25,0:14:19.21,Main,Sign,0000,0000,0000,,{\fnTimes New Roman\fs8\shad0\b1\pos(122,200.666)\c&H000000&\3c&HA9AABA&}Gifu Municipal\NSawara Middle School
+Dialogue: 0,0:14:17.67,0:14:19.21,Main,Sign,0000,0000,0000,,{\fad(470,1)\fnArial\b1\fs18\shad0\blur2\pos(320,311)\3c&H3C3C3C&}The Next Day
+Dialogue: 0,0:14:27.04,0:14:28.46,Main,Kamata,0000,0000,0000,,Took you long enough.
+Dialogue: 0,0:14:28.46,0:14:30.14,Main,Imahariyama,0000,0000,0000,,I-I'm sorry, Senpai.
+Dialogue: 0,0:14:30.14,0:14:33.58,Main,Noda,0000,0000,0000,,Well, you brought some today, didn't you?
+Dialogue: 0,0:14:33.58,0:14:34.86,Main,Imaharhiyama,0000,0000,0000,,U-Um...
+Dialogue: 0,0:14:34.86,0:14:37.93,Main,Seto,0000,0000,0000,,What? You didn't bring any again today?
+Dialogue: 0,0:14:37.93,0:14:39.31,Main,Imahariyama,0000,0000,0000,,I-I'm sorry!
+Dialogue: 0,0:14:39.83,0:14:42.29,Main,Imahariyama,0000,0000,0000,,But I don't have any allowance left...
+Dialogue: 0,0:14:42.29,0:14:44.29,Main,Imahariyama,0000,0000,0000,,I'm sure I'll get more at New Year's.
+Dialogue: 0,0:14:44.29,0:14:48.11,Main,Kamata,0000,0000,0000,,What? But we're going to karaoke today.
+Dialogue: 0,0:14:48.11,0:14:50.23,Main - Top,Imahariyama,0000,0000,0000,,I-I'm not sure what to say...
+Dialogue: 0,0:14:49.38,0:14:51.77,Main - Italics,Yuna,0000,0000,0000,,So she's being threatened by upperclassmen.
+Dialogue: 0,0:14:51.77,0:14:52.92,Main - Italics,Yuna,0000,0000,0000,,That's the worst.
+Dialogue: 0,0:14:53.33,0:14:57.22,Main,Noda,0000,0000,0000,,I guess we'll have to teach you \Na lesson... as your senpais.
+Dialogue: 0,0:14:57.22,0:14:59.74,Main,Imahariyama,0000,0000,0000,,Please forgive me. Please.
+Dialogue: 0,0:15:00.47,0:15:02.40,Main,Kamata,0000,0000,0000,,Oh, come on. Don't cry.
+Dialogue: 0,0:15:02.40,0:15:04.70,Main,Kamata,0000,0000,0000,,You're making it seem \Nlike we're bullying you.
+Dialogue: 0,0:15:04.70,0:15:06.73,Main,Seto,0000,0000,0000,,Well, let's go to the counseling room.
+Dialogue: 0,0:15:06.73,0:15:08.99,Main,Noda,0000,0000,0000,,By that, we mean the bathroom.
+Dialogue: 0,0:15:08.99,0:15:11.27,Main,Seto,0000,0000,0000,,Which one should we use? \NThe third floor again?
+Dialogue: 0,0:15:11.27,0:15:13.68,Main,Noda,0000,0000,0000,,But someone was in there yesterday.
+Dialogue: 0,0:15:13.68,0:15:16.26,Main,Kamata,0000,0000,0000,,I'm sure they don't have to crap\N two days in a row.
+Dialogue: 0,0:15:20.68,0:15:22.48,Main,Seto,0000,0000,0000,,All right, third floor bathroom it is.
+Dialogue: 0,0:15:22.48,0:15:24.55,Main,Yuna,0000,0000,0000,,Oh, Imahariyama-san!
+Dialogue: 0,0:15:24.55,0:15:25.02,Main,Imahariyama,0000,0000,0000,,Huh?
+Dialogue: 0,0:15:25.02,0:15:28.23,Main,Yuna,0000,0000,0000,,There you are. I've been looking for you.
+Dialogue: 0,0:15:28.23,0:15:30.58,Main,Imahariyama,0000,0000,0000,,Um... Naganawa-san?
+Dialogue: 0,0:15:30.93,0:15:32.16,Main,Yuna,0000,0000,0000,,The teacher wants you.
+Dialogue: 0,0:15:32.46,0:15:34.37,Main,Yuna,0000,0000,0000,,And is pretty angry, too.
+Dialogue: 0,0:15:34.37,0:15:35.69,Main,Yuna,0000,0000,0000,,You should definitely hurry.
+Dialogue: 0,0:15:36.62,0:15:38.99,Main,Imahariyama,0000,0000,0000,,R-Right. Thanks...
+Dialogue: 0,0:15:42.36,0:15:44.34,Main,Imahariyama,0000,0000,0000,,Did you just save me?
+Dialogue: 0,0:15:44.34,0:15:45.98,Main,Yuna,0000,0000,0000,,Yeah, kinda.
+Dialogue: 0,0:15:45.98,0:15:47.80,Main,Imahariyama,0000,0000,0000,,Um... But why?
+Dialogue: 0,0:15:47.80,0:15:49.16,Main,Yuna,0000,0000,0000,,Just because.
+Dialogue: 0,0:15:49.73,0:15:53.03,Main,Yuna,0000,0000,0000,,More importantly, what's their deal? \NThey're second-years, aren't they?
+Dialogue: 0,0:15:53.54,0:15:55.75,Main,Imahariyama,0000,0000,0000,,This doesn't concern you, Naganawa-san.
+Dialogue: 0,0:15:56.15,0:15:58.47,Main,Yuna,0000,0000,0000,,Is there a reason you want \Nto keep this a secret?
+Dialogue: 0,0:15:59.58,0:16:02.49,Main,Imahariyama,0000,0000,0000,,They're my senpais on the basketball team.
+Dialogue: 0,0:16:02.98,0:16:08.71,Main,Imahariyama,0000,0000,0000,,They started bullying me when I got\N chosen as a regular over them.
+Dialogue: 0,0:16:09.18,0:16:11.87,Main,Imahariyama,0000,0000,0000,,Then it just kept getting worse...
+Dialogue: 0,0:16:12.72,0:16:17.17,Main,Imahariyama,0000,0000,0000,,If this becomes a huge deal, we might not \Nbe able to compete in the winter tournament.
+Dialogue: 0,0:16:17.17,0:16:20.02,Main,Imahariyama,0000,0000,0000,,So please, don't tell any teachers.
+Dialogue: 0,0:16:20.02,0:16:24.28,Main,Yuna,0000,0000,0000,,Do your other teammates \Nknow that you're being bullied?
+Dialogue: 0,0:16:24.88,0:16:27.26,Main,Imahariyama,0000,0000,0000,,I'm sure they suspect something is going on.
+Dialogue: 0,0:16:27.26,0:16:30.59,Main,Yuna,0000,0000,0000,,I see. What lovely teammates.
+Dialogue: 0,0:16:32.40,0:16:36.87,Main,Yuna,0000,0000,0000,,If you're really okay with how things \Nare right now, I won't do anything.
+Dialogue: 0,0:16:36.87,0:16:40.50,Main,Yuna,0000,0000,0000,,But if you do want to do something,\N I'll help you.
+Dialogue: 0,0:16:41.11,0:16:42.23,Main,Imahariyama,0000,0000,0000,,Help me how?
+Dialogue: 0,0:16:42.23,0:16:46.98,Main,Yuna,0000,0000,0000,,Well, we can ask a lawyer to help gather \Nsome evidence to send to the police.
+Dialogue: 0,0:16:42.23,0:16:58.45,Main,Sign,0000,0000,0000,,{\fnArial\b1\fs8\shad0\pos(319.428,154.572)\3c&HF5FAF9&\c&HBD9E4D&}Please conserve {\c&H6355DB&}water
+Dialogue: 0,0:16:46.98,0:16:48.07,Main,Imahariyama,0000,0000,0000,,The police?!
+Dialogue: 0,0:16:48.07,0:16:52.23,Main,Yuna,0000,0000,0000,,I mean, all a teacher's gonna do \Nis maybe give them a warning.
+Dialogue: 0,0:16:52.48,0:16:55.84,Main,Yuna,0000,0000,0000,,We need to get some solid evidence \Nand then have the lawyer
+Dialogue: 0,0:16:55.84,0:16:58.44,Main,Yuna,0000,0000,0000,,send some documents via certified mail.
+Dialogue: 0,0:16:58.44,0:17:00.66,Main,Imahariyama,0000,0000,0000,,How do I get evidence, though?
+Dialogue: 0,0:17:01.01,0:17:05.13,Main,Yuna,0000,0000,0000,,Are there any messages on your phone,\Nlike them asking for money?
+Dialogue: 0,0:17:05.13,0:17:08.08,Main,Imahariyama,0000,0000,0000,,Nothing that brazen, I don't think.
+Dialogue: 0,0:17:08.08,0:17:13.00,Main,Yuna,0000,0000,0000,,Hmm, in that case, I guess we'll \Nhave to gather some new evidence.
+Dialogue: 0,0:17:13.80,0:17:19.05,Main,Imahariyama,0000,0000,0000,,Hey... will gathering evidence and asking\Na lawyer for help really end the bullying?
+Dialogue: 0,0:17:19.53,0:17:22.01,Main,Yuna,0000,0000,0000,,It worked for me, at least.
+Dialogue: 0,0:17:23.55,0:17:28.14,Main,Yuna,0000,0000,0000,,I mean, even if the bullying ends,\Nit's not like everything goes back to normal.
+Dialogue: 0,0:17:28.14,0:17:30.70,Main,Yuna,0000,0000,0000,,And I don't know what'll \Nhappen with your team.
+Dialogue: 0,0:17:33.76,0:17:36.57,Main,Imahariyama,0000,0000,0000,,Naganawa-san... please help me!
+Dialogue: 0,0:17:43.33,0:17:45.05,Main,Yuna,0000,0000,0000,,It's cheap, but...
+Dialogue: 0,0:17:49.50,0:17:51.46,Main,Sign,0000,0000,0000,,{\an1\b1\fs12\shad0\bord0\c&H202025&\frz9.323\pos(196.571,180.857)}Kama
+Dialogue: 0,0:17:49.50,0:17:51.46,Main,Sign,0000,0000,0000,,{\fs10\shad0\bord0\c&H787C7D&\frz9.323\pos(400.571,149.428)}Now
+Dialogue: 0,0:17:49.50,0:17:51.46,Main,Sign,0000,0000,0000,,{\an1\fs12\shad0\bord0\c&H202025&\frz9.323\pos(205.714,227.714)}You're late
+Dialogue: 0,0:17:54.62,0:17:58.21,Main,Kamata,0000,0000,0000,,What? There's only 3,000 yen here.
+Dialogue: 0,0:17:58.56,0:18:00.67,Main,Kamata,0000,0000,0000,,I told you to bring some 10,000 yen bills.
+Dialogue: 0,0:18:00.67,0:18:04.89,Main,Imahariyama,0000,0000,0000,,U-Um, Kamata-senpai, \NSeto-senpai, Noda-senpai...
+Dialogue: 0,0:18:00.68,0:18:03.64,Main,Sign,0000,0000,0000,,{\an8\fnImpact\shad0\pos(530.857,178.572)\bord0\c&H365761&}The roof is\N{\c&H316DD3&}off limits
+Dialogue: 0,0:18:05.35,0:18:06.45,Main,Kamata,0000,0000,0000,,What?
+Dialogue: 0,0:18:06.45,0:18:08.68,Main,Imahariyama,0000,0000,0000,,Please let this be the last time...
+Dialogue: 0,0:18:08.68,0:18:10.27,Main,Imahariyama,0000,0000,0000,,you take money from me!
+Dialogue: 0,0:18:10.27,0:18:15.14,Main,Kamata,0000,0000,0000,,What? Could you not make it \Nsound like we're robbing you?
+Dialogue: 0,0:18:15.14,0:18:17.95,Main,Imahariyama,0000,0000,0000,,B-But this is nothing more than extortion!
+Dialogue: 0,0:18:17.95,0:18:21.02,Main,Noda,0000,0000,0000,,What? Who do you think you are?
+Dialogue: 0,0:18:21.02,0:18:23.28,Main,Noda,0000,0000,0000,,I guess we need to teach \Nyou a lesson after all.
+Dialogue: 0,0:18:27.55,0:18:30.33,Main,Imahariyama,0000,0000,0000,,It's the team captain. Might be urgent.
+Dialogue: 0,0:18:30.33,0:18:33.18,Main,Kamata,0000,0000,0000,,Tch. Don't you dare tell her we're with you.
+Dialogue: 0,0:18:33.18,0:18:34.67,Main,Imahariyama,0000,0000,0000,,R-Right.
+Dialogue: 0,0:18:35.29,0:18:36.39,Main,Imahariyama,0000,0000,0000,,Hello?
+Dialogue: 0,0:18:36.91,0:18:40.00,Main,Yuna,0000,0000,0000,,The footage we got is perfect. Good work.
+Dialogue: 0,0:18:40.49,0:18:41.63,Main,Imahariyama,0000,0000,0000,,Oh, really?
+Dialogue: 0,0:18:41.63,0:18:42.38,Main,Yuna,0000,0000,0000,,Yeah.
+Dialogue: 0,0:18:42.38,0:18:45.21,Main,Imahariyama,0000,0000,0000,,S-Sorry, I forgot.
+Dialogue: 0,0:18:45.60,0:18:47.56,Main,Yuna,0000,0000,0000,,Let's meet up in the bathroom.
+Dialogue: 0,0:18:47.56,0:18:49.72,Main,Imahariyama,0000,0000,0000,,All right. I'll be right there.
+Dialogue: 0,0:18:50.17,0:18:51.32,Main,Imahariyama,0000,0000,0000,,Please excuse me!
+Dialogue: 0,0:18:54.86,0:18:56.57,Main,Sign,0000,0000,0000,,{\fnComic Sans MS\fs12\shad0\3c&HD5CC67&\c&H58544D&\b1\pos(74.285,211.143)}Let's keep the {\c&H89DFBE&}toilets {\c&H58544D&}clean.
+Dialogue: 0,0:18:55.25,0:18:56.56,Main,Yuna,0000,0000,0000,,Good work.
+Dialogue: 0,0:18:57.41,0:18:58.21,Main,Imahariyama,0000,0000,0000,,Thanks...
+Dialogue: 0,0:18:58.52,0:19:00.80,Main,Yuna,0000,0000,0000,,Okay, I'll send you the video.
+Dialogue: 0,0:18:58.53,0:19:05.74,Main,Sign,0000,0000,0000,,{\fnArial\b1\fs8\shad0\3c&HF5FAF9&\c&HBD9E4D&\pos(323.12,176.11)}Please conserve {\c&H6355DB&}water
+Dialogue: 0,0:19:00.80,0:19:01.53,Main,Imahariyama,0000,0000,0000,,Okay.
+Dialogue: 0,0:19:03.21,0:19:05.75,Main,Yuna,0000,0000,0000,,It's up to you what you do with that evidence.
+Dialogue: 0,0:19:05.74,0:19:10.96,Main,Sign,0000,0000,0000,,{\fnComic Sans MS\fs12\shad0\3c&HD5CC67&\c&H58544D&\b1\pos(74.285,211.143)}Let's keep the {\c&H89DFBE&}toilets {\c&H58544D&}clean.
+Dialogue: 0,0:19:06.00,0:19:10.96,Main,Yuna,0000,0000,0000,,You can show a teacher, get a lawyer,\N or take it to the police.
+Dialogue: 0,0:19:10.96,0:19:12.68,Main,Yuna,0000,0000,0000,,Consider your options carefully.
+Dialogue: 0,0:19:12.68,0:19:15.37,Main,Imahariyama,0000,0000,0000,,Yeah, I will.
+Dialogue: 0,0:19:15.66,0:19:18.80,Main,Yuna,0000,0000,0000,,Okay, I'm gonna go grab the camera.
+Dialogue: 0,0:19:15.67,0:19:22.64,Main,Sign,0000,0000,0000,,{\fnComic Sans MS\fs8\shad0\3c&HD5CC67&\c&H58544D&\b1\pos(90.9,118.835)}Let's keep the {\c&H89DFBE&}toilets {\c&H58544D&}clean.
+Dialogue: 0,0:19:18.80,0:19:22.65,Main,Imahariyama,0000,0000,0000,,Thank you so much. \NYou're amazing, Naganawa-san.
+Dialogue: 0,0:19:22.65,0:19:23.60,Main,Yuna,0000,0000,0000,,How so?
+Dialogue: 0,0:19:23.60,0:19:26.05,Main,Imahariyama,0000,0000,0000,,You're just like a detective.
+Dialogue: 0,0:19:23.60,0:19:26.06,Main,Sign,0000,0000,0000,,{\fnComic Sans MS\fs8\shad0\3c&HD5CC67&\c&H58544D&\b1\pos(71.823,122.527)}Let's keep the {\c&H89DFBE&}toilets {\c&H58544D&}clean.
+Dialogue: 0,0:19:26.05,0:19:30.16,Main,Yuna,0000,0000,0000,,N-Not really. Actual detectives \Nare way more amazing...
+Dialogue: 0,0:19:32.48,0:19:35.44,Main,Sign,0000,0000,0000,,{\fnArial\b1\fay.05\fs14\c&HFAF7E8&\3c&HB6924F&\4c&HB6924F&\pos(299.333,128.667)}Kaburaya Detective Agency
+Dialogue: 0,0:19:32.48,0:19:35.44,Main,Sign,0000,0000,0000,,{\fnArial\b1\shad0\fay.03\fs8\c&H5D262D&\an8\3c&H356EA3&\blur2\4c&HBE9546&\pos(322.762,242.285)}RAICHO
+Dialogue: 0,0:19:33.80,0:19:35.45,Main,Sosuke,0000,0000,0000,,Thanks for coming by.
+Dialogue: 0,0:19:36.07,0:19:40.15,Main,Sosuke,0000,0000,0000,,She's been getting really lonely lately \Nsince she hasn't been able to see you.
+Dialogue: 0,0:19:40.15,0:19:41.39,Main,Yuna,0000,0000,0000,,Really?
+Dialogue: 0,0:19:41.39,0:19:44.23,Main,Sara,0000,0000,0000,,I-I wasn't particularly lonely!
+Dialogue: 0,0:19:44.56,0:19:45.68,Main,Sosuke,0000,0000,0000,,Oh, really?
+Dialogue: 0,0:19:45.68,0:19:50.59,Main,Sosuke,0000,0000,0000,,"Yuna's replies have been so cold lately." \NPretty sure I heard you say that.
+Dialogue: 0,0:19:50.59,0:19:55.32,Main,Sara,0000,0000,0000,,D-Do not spread such malicious lies! \NI haven't said anything of the sort!
+Dialogue: 0,0:19:55.32,0:19:56.48,Main,Sosuke,0000,0000,0000,,You totally did.
+Dialogue: 0,0:19:56.48,0:19:59.50,Main,Sara,0000,0000,0000,,What? At what hour, minute, \Nand second did I say that?
+Dialogue: 0,0:19:59.50,0:20:02.42,Main,Sara,0000,0000,0000,,If you insist that I said that, I want proof!
+Dialogue: 0,0:20:02.42,0:20:07.13,Main,Yuna,0000,0000,0000,,Huh. So I guess you {\i1}were{\i0} lonely \Nnot being able to see me.
+Dialogue: 0,0:20:07.13,0:20:12.36,Main,Sara,0000,0000,0000,,Well... I was worried that \NI may have angered you.
+Dialogue: 0,0:20:12.36,0:20:14.81,Main,Sosuke,0000,0000,0000,,Yeah, anyone would get mad if you
+Dialogue: 0,0:20:14.81,0:20:18.44,Main,Sosuke,0000,0000,0000,,suddenly broke a promise\N like going to middle school together.
+Dialogue: 0,0:20:19.48,0:20:21.61,Main,Yuna,0000,0000,0000,,You don't have to worry about that anymore.
+Dialogue: 0,0:20:21.61,0:20:24.21,Main,Yuna,0000,0000,0000,,I know you didn't mean \Nanything malicious by it.
+Dialogue: 0,0:20:24.21,0:20:25.27,Main,Sara,0000,0000,0000,,Really?!
+Dialogue: 0,0:20:25.59,0:20:26.37,Main,Yuna,0000,0000,0000,,Yeah.
+Dialogue: 0,0:20:26.37,0:20:28.25,Main,Sara,0000,0000,0000,,Oh, thank goodness!
+Dialogue: 0,0:20:28.25,0:20:32.21,Main,Sara,0000,0000,0000,,Honestly, we could have just lied \Nabout my age so I could go to middle school,
+Dialogue: 0,0:20:32.21,0:20:36.66,Main,Sara,0000,0000,0000,,but I chose not to so I could \Nreceive the title "Grade School Detective."
+Dialogue: 0,0:20:36.66,0:20:39.00,Main,Sara,0000,0000,0000,,I'm so glad you understand, though.
+Dialogue: 0,0:20:39.00,0:20:40.04,Main,Yuna,0000,0000,0000,,Wait a minute, damn it.
+Dialogue: 0,0:20:40.04,0:20:45.06,Main,Sosuke,0000,0000,0000,,Well, it's certainly true that \Nshe considers you a dear friend.
+Dialogue: 0,0:20:45.71,0:20:47.67,Main,Sosuke,0000,0000,0000,,I hope you'll continue being friends.
+Dialogue: 0,0:20:47.67,0:20:51.11,Main,Yuna,0000,0000,0000,,Oh, actually, I'm not here to see Sara today.
+Dialogue: 0,0:20:51.11,0:20:54.26,Main,Yuna,0000,0000,0000,,Um, Kaburaya... Kusanagi-san?
+Dialogue: 0,0:20:54.62,0:20:56.48,Main,Sosuke,0000,0000,0000,,You can just call me whatever's easiest.
+Dialogue: 0,0:20:56.48,0:20:57.95,Main,Yuna,0000,0000,0000,,Okay, Mister.
+Dialogue: 0,0:20:57.95,0:20:59.29,Main,Sosuke,0000,0000,0000,,M-Mister—
+Dialogue: 0,0:20:59.59,0:21:01.95,Main,Yuna,0000,0000,0000,,How do you become a detective?
+Dialogue: 0,0:21:01.95,0:21:05.10,Main,Sara,0000,0000,0000,,Oh? You wish to become \Na detective too, Yuna?
+Dialogue: 0,0:21:05.10,0:21:08.56,Main,Yuna,0000,0000,0000,,Not exactly. I'm just curious\N about them right now.
+Dialogue: 0,0:21:08.56,0:21:10.49,Main,Yuna,0000,0000,0000,,Something happened at school.
+Dialogue: 0,0:21:10.49,0:21:13.20,Main,Sara,0000,0000,0000,,Don't tell me you're getting bullied again!
+Dialogue: 0,0:21:13.20,0:21:14.66,Main,Yuna,0000,0000,0000,,No.
+Dialogue: 0,0:21:16.65,0:21:19.51,Main,Yuna,0000,0000,0000,,I saved a classmate who was getting bullied.
+Dialogue: 0,0:21:19.96,0:21:22.71,Main,Yuna,0000,0000,0000,,So I did what you showed me before.
+Dialogue: 0,0:21:22.71,0:21:25.03,Main,Sara,0000,0000,0000,,Well done, Yuna.
+Dialogue: 0,0:21:25.03,0:21:26.93,Main,Sosuke,0000,0000,0000,,This is some pretty solid evidence.
+Dialogue: 0,0:21:26.93,0:21:30.48,Main,Yuna,0000,0000,0000,,The thing is... I had a lot of fun.
+Dialogue: 0,0:21:30.48,0:21:34.89,Main,Yuna,0000,0000,0000,,I got all excited when I was tailing them\N and when I was hiding the camera.
+Dialogue: 0,0:21:34.89,0:21:39.91,Main,Yuna,0000,0000,0000,,That was more compelling than any\Ndesire I had to help my classmate.
+Dialogue: 0,0:21:40.86,0:21:45.54,Main,Yuna,0000,0000,0000,,Maybe that's wrong. Is it bad that I want\N to become a detective because of it?
+Dialogue: 0,0:21:45.54,0:21:48.20,Main,Sosuke,0000,0000,0000,,No, I don't think so.
+Dialogue: 0,0:21:48.20,0:21:49.42,Main,Yuna,0000,0000,0000,,Really?
+Dialogue: 0,0:21:49.42,0:21:54.34,Main,Sosuke,0000,0000,0000,,Yeah. At my former agency, the reason \Nmost people wanted to become detectives
+Dialogue: 0,0:21:54.34,0:21:56.76,Main,Sosuke,0000,0000,0000,,was "because it seemed fun."
+Dialogue: 0,0:21:56.76,0:22:02.22,Main,Sara,0000,0000,0000,,Indeed. Though detectives work for justice,\N nothing beats having a fun job.
+Dialogue: 0,0:22:02.22,0:22:03.42,Main,Yuna,0000,0000,0000,,I see...
+Dialogue: 0,0:22:04.81,0:22:07.38,Main,Yuna,0000,0000,0000,,So I can pursue this because it's fun.
+Dialogue: 0,0:22:09.57,0:22:11.13,Main,Yuna,0000,0000,0000,,Thanks, Mister!
+Dialogue: 0,0:22:11.67,0:22:15.09,Main,Yuna,0000,0000,0000,,I'm going to become a \Ndetective in the future!
+Dialogue: 0,0:23:50.49,0:23:54.99,Main,Sign,0000,0000,0000,,{\fnArial\b1\fs14\shad0\c&H224453&\3c&H66E5F4&\pos(319.6,96.133)\4c&H55DFEF&}I swear, as Sara Kusanagi-sama's loyal retainer, that I will serve\Nher faithfully. Also, may we have a plentiful crop again this year.\N-Yayoi Yasunaga
+Dialogue: 0,0:23:54.99,0:24:10.00,Main,Sign,0000,0000,0000,,{\bord3\fnCourier New\b1\shad0\fs16\pos(538.91,290.364)}#Next Time
+Dialogue: 0,0:23:55.48,0:23:57.72,Main - Top,Livia,0000,0000,0000,,This machine is calling me!
+Dialogue: 0,0:23:57.72,0:23:59.25,Main - Top,Livia,0000,0000,0000,,Let us fight fair and square!
+Dialogue: 0,0:23:59.66,0:24:05.70,Main - Top,Livia,0000,0000,0000,,Again, I'd like to refrain from losing when \Nall those exciting visuals are playing!
+Dialogue: 0,0:24:05.70,0:24:09.56,Main - Top,Livia,0000,0000,0000,,It hurts so much more than \Njust losing regularly!
+
+ 
